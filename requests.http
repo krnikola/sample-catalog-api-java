@@ -1,0 +1,15 @@
+### Get all categories
+GET http://localhost:8080/api/categories
+Accept: application/json
+
+### Create category
+POST http://localhost:8080/api/categories
+Content-Type: application/json
+
+{
+  "name": "Electronics"
+}
+
+### Get all categories again
+GET http://localhost:8080/api/categories
+Accept: application/json
